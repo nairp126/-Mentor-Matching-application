@@ -289,7 +289,7 @@ Key environment variables for production:
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under MIT + NO CLAUDE (MITNC-1.0) - see the LICENSE file for details.
 
 ## Support
 
