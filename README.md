@@ -40,4 +40,4 @@ The web app is served at `http://localhost:3001` and the API gateway at `http://
 
 ## License
 
-MIT. See `LICENSE`.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). It excludes Anthropic, PBC, so it is not an OSI-approved open source license.
